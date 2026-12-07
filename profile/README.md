@@ -1,19 +1,27 @@
 <p align="center">
-<img src="../images/PWbanner.png" alt="PassWarriors - A chave para sua segurança digital" width="100%">
+<img src="../images/PWbanner.png" alt="PassWarriors - Segurança e Tecnologia" width="100%">
 </p>
 
-<h1 align="center">🛡️ PassWarriors</h1>
+<h1 align="center">🛡️ PASSWARRIORS</h1>
 
 <p align="center">
-<strong>A chave para a sua segurança digital.</strong>
-<br>
-Transformando ideias em soluções através da tecnologia, segurança e inovação.
+<strong>SECURITY • TECHNOLOGY • INNOVATION</strong>
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Status-Em%20desenvolvimento-blue?style=for-the-badge" alt="Status">
-<img src="https://img.shields.io/badge/Linguagem-Java-orange?style=for-the-badge&logo=java" alt="Java">
-<img src="https://img.shields.io/badge/Área-Desenvolvimento%20de%20Software-purple?style=for-the-badge" alt="Área">
+Desenvolvendo tecnologia. Construindo segurança. Protegendo o futuro.
+</p>
+
+<p align="center">
+<a href="https://github.com/PassWarriors/01-SistemaLogin">🔐 Sistema de Login</a>
+&nbsp; ◆ &nbsp;
+<a href="https://github.com/PassWarriors/02-AgendaContatos">📇 Agenda de Contatos</a>
+&nbsp; ◆ &nbsp;
+<a href="https://github.com/PassWarriors/03-PassGuardian">🛡️ PassGuardian</a>
+</p>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,mysql,git,github,figma&theme=dark" alt="Tecnologias utilizadas pela PassWarriors">
 </p>
 
 🏢 Sobre a PassWarriors
@@ -92,7 +100,7 @@ Tecnologia principal: Java.
 Utilizamos ferramentas e tecnologias que auxiliam no desenvolvimento, organização e manutenção dos nossos projetos.
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=java,mysql,git,github,figma,vscode,idea" alt="Tecnologias utilizadas">
+<img src="https://skillicons.dev/icons?i=java,mysql,git,github,figma,vscode,idea&theme=dark" alt="Stack tecnológica da PassWarriors">
 </p>
 
 Categoria	Tecnologias
@@ -155,9 +163,9 @@ Período: 2026.2.
 📬 Contato Oficial
 
 <p align="center">
-<strong>PassWarriors</strong>
+<strong>PASSWARRIORS</strong>
 <br>
-A chave para a sua segurança digital.
+<i>Security • Technology • Innovation</i>
 <br><br>
 📧 <a href="mailto:passworriors@gmail.com">passworriors@gmail.com</a>
 <br>
@@ -165,7 +173,7 @@ A chave para a sua segurança digital.
 </p>
 
 <p align="center">
-Desenvolvido com ☕ e dedicação pela equipe <strong>PassWarriors</strong>.
+<strong>Desenvolvido com ☕ e dedicação pela equipe PassWarriors.</strong>
 <br>
 <sub>Transformando conhecimento em tecnologia.</sub>
 </p>
