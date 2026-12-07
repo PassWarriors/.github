@@ -1,73 +1,171 @@
 <p align="center">
-  <img src="../images/PWbanner.png" alt="Banner PassWarriors" width="100%">
+<img src="../images/PWbanner.png" alt="PassWarriors - A chave para sua segurança digital" width="100%">
 </p>
 
-# 🛡 PassWarriors — Segurança e Controle em Suas Mãos
+<h1 align="center">🛡️ PassWarriors</h1>
 
-Unindo segurança digital, criptografia e usabilidade.
-Somos a **PassWarriors**, uma startup acadêmica focada no desenvolvimento de soluções em software que devolvem ao usuário o controle total sobre suas credenciais e a sua privacidade na web.
+<p align="center">
+<strong>A chave para a sua segurança digital.</strong>
+<br>
+Transformando ideias em soluções através da tecnologia, segurança e inovação.
+</p>
 
----
+<p align="center">
+<img src="https://img.shields.io/badge/Status-Em%20desenvolvimento-blue?style=for-the-badge" alt="Status">
+<img src="https://img.shields.io/badge/Linguagem-Java-orange?style=for-the-badge&logo=java" alt="Java">
+<img src="https://img.shields.io/badge/Área-Desenvolvimento%20de%20Software-purple?style=for-the-badge" alt="Área">
+</p>
 
-## 🏢 Sobre a Empresa
+🏢 Sobre a PassWarriors
 
-A **PassWarriors** nasceu da necessidade de criar um ambiente seguro e intuitivo para o gerenciamento de senhas. Desenvolvemos ferramentas modernas que não apenas armazenam credenciais, mas também alertam proativamente os usuários sobre possíveis vazamentos de dados, elevando o padrão de segurança pessoal.
+A PassWarriors é uma equipe acadêmica de desenvolvimento de software dedicada à criação de soluções tecnológicas que unem funcionalidade, organização, segurança e experiência do usuário.
 
-* **Missão:** Proteger a identidade digital dos nossos usuários através de um gerenciamento de senhas seguro, acessível e transparente.
-* **Visão:** Ser a referência na nossa disciplina em desenvolvimento de software focado em segurança e boas práticas de POO.
-* **Valores:** Segurança, Transparência, Colaboração e Código Limpo.
+Nascemos com o propósito de transformar conhecimentos adquiridos na área de desenvolvimento em aplicações práticas, aplicando conceitos de Engenharia de Software, Programação Orientada a Objetos (POO), arquitetura de sistemas e boas práticas de programação.
 
----
+Mais do que desenvolver aplicações, buscamos construir soluções que representem evolução técnica, colaboração e compromisso com a qualidade do software.
 
-## 👥 Nossa Equipe e Atribuições
+🎯 Nossa Missão
 
-| Integrante | Função Principal | Atribuições no Projeto |
-| --- | --- | --- |
-| **Júlio** | GitHub & Backend | Gestão do repositório, versionamento, integração e regras de negócio. |
-| **João** | Backend & UI/UX | Lógica da aplicação, arquitetura do sistema e apoio nas interfaces. |
-| **Luana** | UI/UX Design | Identidade visual, prototipagem (Figma) e experiência do usuário. |
-| **John** | Front-end | Desenvolvimento das telas, integração com o backend e usabilidade. |
-| **Arthur** | Backend | Modelagem do banco de dados, criptografia e persistência de dados. |
+Desenvolver soluções de software acessíveis, funcionais e bem estruturadas, aplicando tecnologia para simplificar tarefas e melhorar a experiência dos usuários.
 
----
+🔭 Nossa Visão
 
-## 🔑 Nosso Projeto Principal: Gerenciador de Senhas Seguras
+Consolidar a PassWarriors como uma equipe de referência em desenvolvimento acadêmico de software, destacando-se pela qualidade dos projetos, inovação e evolução contínua.
 
-O nosso produto principal é um sistema desktop desenvolvido em Java, focado na rotina real de usuários que precisam gerenciar múltiplas credenciais com segurança:
+💎 Nossos Valores
+Segurança: Priorizar a proteção e a integridade das informações.
+Transparência: Desenvolver soluções claras e compreensíveis.
+Colaboração: Valorizar o trabalho em equipe e o compartilhamento de conhecimento.
+Inovação: Buscar novas possibilidades e melhorias constantes.
+Código Limpo: Aplicar boas práticas para criar sistemas organizados e sustentáveis.
+🚀 Nossos Projetos
 
-* 🔐 **Cofre de Senhas:** Armazenamento seguro de credenciais categorizadas.
-* 🚨 **Monitoramento de Vazamentos (Breach Check):** Diferencial do sistema que alerta se uma senha já foi exposta em vazamentos de dados na web.
-* 📊 **Dashboard de Segurança:** Visão geral da saúde das senhas (fortes, fracas, reutilizadas).
-* 🗂️️ **Organização Intuitiva:** Interface amigável para pesquisa e edição rápida de acessos.
+A PassWarriors trabalha no desenvolvimento de aplicações que exploram diferentes áreas da programação, desde autenticação e gerenciamento de informações até soluções voltadas à segurança digital.
 
----
+🔐 01 — Sistema de Login
 
-## 🛠️ Tecnologias & Ferramentas
+Repositório: 01-SistemaLogin
 
-* **Linguagem Principal:** Java ☕
-* **Interface Gráfica:** JavaFX/Swing 🖥️
-* **Banco de Dados:** MySQL 🗄️
-* **Versionamento & Gestão:** Git & GitHub 🐙
-* **Design & Prototipagem:** Figma 🎨
+Sistema de autenticação desenvolvido em Java, responsável por identificar o usuário e disponibilizar acesso às aplicações da equipe.
 
----
+Principais características:
 
-## 📁 Documentação & Acesso Rápido
+Interface gráfica desenvolvida com Java Swing.
+Tela de autenticação.
+Integração com os projetos da organização.
+Menu de seleção de aplicações.
+Estrutura baseada em Programação Orientada a Objetos.
 
-Para consultar os detalhes do desenvolvimento e prototipagem do **PassWarriors**, acesse os links oficiais:
+Tecnologias: Java, Java Swing e Git.
 
-* 🎨 **[UI/UX e Identidade Visual](https://github.com/PassWarriors/Sistema-Login/tree/main/docs/ui-ux)**: Protótipos interativos no Figma, paleta de cores, rascunhos de telas e guias de estilo.
-* 📝 **[Histórico de Reuniões & Atas](../docs/reunioes.md)**: Registro de decisões da equipe, divisão de tarefas e alinhamentos semanais.
-* 🏗️ **[Arquitetura do Sistema & POO](../docs/arquitetura.md)**: Diagramas de classe, modelagem do banco de dados e especificações de segurança.
+📇 02 — Agenda de Contatos
 
----
+Repositório: 02-AgendaContatos
 
-## 📬 Contato Oficial
+Aplicação desktop destinada ao gerenciamento de contatos pessoais, desenvolvida como exercício prático de evolução dos conceitos de POO.
 
-* **Organização:** PassWarriors
+Principais funcionalidades:
 
-* **E-mail Oficial:** *passworriors@gmail.com*
+Cadastro de contatos.
+Consulta e listagem de registros.
+Pesquisa de contatos.
+Atualização de informações.
+Exclusão de registros.
+Persistência automática dos dados em arquivo.
 
-```
+Tecnologias: Java, Java Swing, Collections Framework e Git.
 
-```
+🛡️ 03 — PassGuardian
+
+Repositório: 03-PassGuardian
+
+Projeto da organização voltado ao desenvolvimento de soluções relacionadas à segurança digital e ao gerenciamento de credenciais.
+
+O repositório faz parte da evolução dos projetos da equipe e está disponível para acompanhamento de sua estrutura e desenvolvimento.
+
+Objetivo: explorar conceitos de desenvolvimento de software, organização de código e segurança da informação.
+
+Tecnologia principal: Java.
+
+🛠️ Tecnologias e Ferramentas
+
+Utilizamos ferramentas e tecnologias que auxiliam no desenvolvimento, organização e manutenção dos nossos projetos.
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,mysql,git,github,figma,vscode,idea" alt="Tecnologias utilizadas">
+</p>
+
+Categoria	Tecnologias
+Linguagem de programação	Java
+Interfaces gráficas	Java Swing
+Banco de dados	MySQL (em estudos e desenvolvimento)
+Versionamento	Git e GitHub
+Design e prototipagem	Figma
+IDEs e editores	NetBeans, IntelliJ IDEA e VS Code
+📚 Conceitos Aplicados
+Programação Orientada a Objetos (POO).
+Encapsulamento, herança e polimorfismo.
+Separação de responsabilidades.
+Organização em camadas.
+Manipulação e persistência de dados.
+Estruturas de dados e coleções.
+Desenvolvimento de interfaces gráficas.
+Versionamento e colaboração com Git.
+👥 Nossa Equipe
+
+Por trás de cada projeto existe uma equipe comprometida com o aprendizado, a colaboração e a construção de soluções de qualidade.
+
+Integrante	Área de atuação	Responsabilidades
+Júlio César	GitHub & Backend	Gestão dos repositórios, versionamento, integração e regras de negócio.
+João Marcos	Backend & UI/UX	Lógica da aplicação, arquitetura e apoio ao desenvolvimento das interfaces.
+Luana de Sousa	UI/UX Design	Identidade visual, prototipagem, Figma e experiência do usuário.
+John Keyrrison	Front-end	Desenvolvimento das interfaces e integração com o backend.
+Arthur Trindade	Backend	Modelagem de dados, persistência e implementação de funcionalidades.
+📁 Documentação
+
+A documentação é parte fundamental do nosso processo de desenvolvimento. Nela registramos decisões, estruturas, protótipos e informações importantes para a evolução dos projetos.
+
+Documento	Descrição
+🎨 UI/UX e Identidade Visual	Protótipos, paleta de cores, interfaces e guias visuais.
+📝 Histórico de Reuniões	Registro de reuniões, decisões e divisão de tarefas.
+🏗️ Arquitetura do Sistema	Estrutura dos projetos, diagramas e conceitos de POO.
+📈 Nosso Desenvolvimento
+
+Acreditamos que bons softwares são construídos por meio de evolução contínua.
+
+Por isso, nossos projetos passam por etapas de planejamento, implementação, testes, documentação e aprimoramento.
+
+Nosso processo busca:
+
+Aplicar os conhecimentos adquiridos em sala de aula.
+Melhorar continuamente a estrutura e a qualidade do código.
+Desenvolver interfaces intuitivas e funcionais.
+Trabalhar de forma colaborativa utilizando Git e GitHub.
+Documentar as decisões e funcionalidades dos sistemas.
+🎓 Contexto Acadêmico
+
+Os projetos da PassWarriors fazem parte da jornada de aprendizado e desenvolvimento técnico da equipe, com aplicação prática dos conceitos de Programação Orientada a Objetos e desenvolvimento de software.
+
+Instituição: Instituto Federal de Educação, Ciência e Tecnologia do Ceará (IFCE).
+
+Área de estudo: Desenvolvimento de Software e Programação Orientada a Objetos.
+
+Período: 2026.2.
+
+📬 Contato Oficial
+
+<p align="center">
+<strong>PassWarriors</strong>
+<br>
+A chave para a sua segurança digital.
+<br><br>
+📧 <a href="mailto:passworriors@gmail.com">passworriors@gmail.com</a>
+<br>
+🐙 <a href="https://github.com/PassWarriors">GitHub — PassWarriors</a>
+</p>
+
+<p align="center">
+Desenvolvido com ☕ e dedicação pela equipe <strong>PassWarriors</strong>.
+<br>
+<sub>Transformando conhecimento em tecnologia.</sub>
+</p>
